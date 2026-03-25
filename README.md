@@ -5,7 +5,7 @@ I specialize in turning messy data into strategic business decisions. My work sp
 
 ---
 
-### 🚀 Featured Projects
+### My Projects
 
 #### 💉 [Flu Vaccine Predictive Modeling](https://github.com/devika-gawade/Flu-Vaccine-Predictive-Modeling)
 * **The Problem:** VaxCare faced a $12.5M revenue risk due to declining vaccine uptake.
