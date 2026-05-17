@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Devika Gawade
-**Data Analyst | Process Optimizer | MSBA Candidate**
+**Data Analyst | Process Optimizer | UW-Madison MSBA '26**
 
 I specialize in turning messy data into strategic business decisions. My work spans from predictive machine learning models for public health to mathematical optimization for small business operations.
 
@@ -25,8 +25,9 @@ I specialize in turning messy data into strategic business decisions. My work sp
 ---
 
 ### 🛠️ Technical Toolbox
-* **Languages:** Python (Pandas, Scikit-Learn, XGBoost), SQL, STATA.
+* **Languages:** Python (Pandas, Scikit-Learn, XGBoost), R, SQL, STATA.
 * **Visualization:** Tableau, Power BI, Matplotlib, Seaborn, Lucidchart.
+* **Databases, ETL & Cloud:** Snowflake, Databricks, Alteryx, dbt (Data Build Tool), AWS (Redshift, S3, SageMaker).
 * **Domain Knowledge:** Predictive Modeling,Linear Programming.
 
 ---
