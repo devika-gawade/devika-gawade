@@ -26,7 +26,7 @@ I specialize in turning messy data into strategic business decisions. My work sp
 
 ### 🛠️ Technical Toolbox
 * **Languages:** Python (Pandas, Scikit-Learn, XGBoost), SQL, STATA.
-* **Visualization:** Tableau, Matplotlib, Seaborn, Lucidchart.
+* **Visualization:** Tableau, Power BI, Matplotlib, Seaborn, Lucidchart.
 * **Domain Knowledge:** Predictive Modeling,Linear Programming.
 
 ---
